@@ -11,12 +11,24 @@ Software engineer in Berlin. I build interactive 3D and VR tools and the service
 
 ### Research and work
 
-| | |
-|---|---|
-| **Recording, Playback & Editing of IK Avatar Movements in VR**<br>M.Sc. thesis, 2026 | Records full-body inverse-kinematics avatar performances and edits them inside the virtual scene, with keyframe editing and *possession* editing (take over a recorded avatar and re-perform a segment). Unity, C#. |
-| **ReVRse / EditVR**<br>VR & Visualization group, Bauhaus-Universität Weimar, 2024–2026 | Editing tools for immersive recordings: undoable edit operations, Unity/C# ↔ C++ data exchange, and real-time interaction that fits the headset's frame budget. Shown at SUMMAERY 2025. |
-| **Open Model Lab and an educational chatbot**<br>eTeach-Netzwerk Thüringen, 2024–2026 | Self-hosted LLM platform for teaching (vLLM, FastAPI, Docker, Prometheus/Grafana), limited to university networks with no prompts stored, plus a GPT-4o chatbot fine-tuned on Moodle course content. |
-| **Editing Immersive Recordings: An Elicitation Study**<br>ACM VRST '24 | Lammert, Linß, García Cano, Zöppig, Fröhlich. [DOI](https://doi.org/10.1145/3641825.3689499) · [PDF](https://www.uni-weimar.de/fileadmin/user/fak/medien/professuren/Virtual_Reality/documents/publications/2024-Editing_Immersive_Recordings-An_Elicitation_Study_Author_Version.pdf) |
+<table>
+<tr>
+<td width="45%"><img src="images/thesis-ik-editing.jpg" alt="Keyframe editing and possession editing of a recorded IK avatar, seen from inside the headset" width="400"></td>
+<td><b>Recording, Playback &amp; Editing of IK Avatar Movements in VR</b><br><sub>M.Sc. thesis, 2026 · grade 1.0</sub><br><br>Records full-body inverse-kinematics avatar performances and edits them inside the virtual scene, with keyframe editing and <i>possession</i> editing (take over a recorded avatar and re-perform a segment). Unity, C#.</td>
+</tr>
+<tr>
+<td width="45%"><img src="images/revrse-editvr.jpg" alt="Editing an immersive recording in a low-poly forest scene" width="400"></td>
+<td><b>ReVRse / EditVR</b><br><sub>VR &amp; Visualization group, Bauhaus-Universität Weimar, 2024–2026</sub><br><br>Editing tools for immersive recordings: undoable edit operations, Unity/C# ↔ C++ data exchange, and real-time interaction that fits the headset's frame budget. Shown at SUMMAERY 2025.</td>
+</tr>
+<tr>
+<td width="45%"><img src="images/open-model-lab.jpg" alt="Open Model Lab landing page: open-source AI models run locally at Thuringian universities" width="400"></td>
+<td><b>Open Model Lab and an educational chatbot</b><br><sub>eTeach-Netzwerk Thüringen, 2024–2026</sub><br><br>Self-hosted LLM platform for teaching (vLLM, FastAPI, Docker, Prometheus/Grafana), limited to university networks with no prompts stored, plus a GPT-4o chatbot fine-tuned on Moodle course content.</td>
+</tr>
+<tr>
+<td width="45%"><img src="images/vrst24-figure.jpg" alt="Sketches of envisioned editing tools: viewer placement, collaborative review, optional transitions" width="400"></td>
+<td><b>Editing Immersive Recordings: An Elicitation Study</b><br><sub>ACM VRST '24</sub><br><br>Interviews with expert video editors about the challenges and tools they envision for editing immersive recordings of VR sessions.<br><br>Lammert, Linß, García Cano, Zöppig, Fröhlich · <a href="https://doi.org/10.1145/3641825.3689499">DOI</a> · <a href="https://www.uni-weimar.de/fileadmin/user/fak/medien/professuren/Virtual_Reality/documents/publications/2024-Editing_Immersive_Recordings-An_Elicitation_Study_Author_Version.pdf">PDF</a></td>
+</tr>
+</table>
 
 ### Projects you can open
 
